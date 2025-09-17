@@ -1,16 +1,16 @@
 <?PHP
 function conectate(){
 
-		$serverName = "DCBAHIA\MSSQLSERVER2014"; //serverName\instanceName
+		$serverName = "localhost"; //serverName\instanceName
 		$connectionInfo = array( "Database"		=>"VAD10",
 								 "UID"	   		=>"sa",
-								 "PWD"	   		=>"Ec14312183.-",
+								 "PWD"	   		=>"",
 								 "CharacterSet" =>"UTF-8"
 								 );
 		$conn = sqlsrv_connect( $serverName, $connectionInfo);
 	
 		if( $conn  == false) {
-			 echo "Conexión no se pudo establecer.<br />";
+			 echo "ConexiÃ³n no se pudo establecer.<br />";
 			 die( print_r( sqlsrv_errors(), true));
 		}else{
 			return $conn;
