@@ -1,0 +1,20 @@
+<tbody>
+<?php
+include 'functions.php';
+$users = getUsers();
+foreach ($users as $user) {
+    echo "<tr>
+            <td>{$user['id_usuario']}</td>
+            <td>{$user['cedula']}</td>
+            <td>{$user['nombre']}</td>
+            <td>{$user['apellido']}</td>
+            <td>{$user['cargo']}</td>
+            <td>{$user['email']}</td>
+            <td>
+                <button class='btn btn-warning'>Editar</button>
+                <button class='btn btn-danger'>Eliminar</button>
+            </td>
+        </tr>";
+}
+?>
+</tbody>
